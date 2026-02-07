@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Feb  7 22:53:29 2026
+# Process ID: 34640
+# Current directory: E:/FPGA/VHDL/2026 Projects/01 LED/LED/LED.runs/synth_1
+# Command line: vivado.exe -log Flashy_LED.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Flashy_LED.tcl
+# Log file: E:/FPGA/VHDL/2026 Projects/01 LED/LED/LED.runs/synth_1/Flashy_LED.vds
+# Journal file: E:/FPGA/VHDL/2026 Projects/01 LED/LED/LED.runs/synth_1\vivado.jou
+# Running On: DESKTOP-EFRMAI2, OS: Windows, CPU Frequency: 3700 MHz, CPU Physical cores: 24, Host memory: 34281 MB
+#-----------------------------------------------------------
+source Flashy_LED.tcl -notrace
