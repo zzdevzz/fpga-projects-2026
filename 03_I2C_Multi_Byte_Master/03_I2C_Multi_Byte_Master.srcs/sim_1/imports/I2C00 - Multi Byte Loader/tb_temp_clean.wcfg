@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1,167.045000 us"></ZoomStartTime>
+      <ZoomEndTime time="1,579.545001 us"></ZoomEndTime>
+      <Cursor1Time time="1,400.045000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="236"></NameColumnWidth>
+      <ValueColumnWidth column_width="98"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="group256" type="group">
+      <obj_property name="label">tb</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_top/tb_BTNL" type="logic">
+         <obj_property name="ElementShortName">tb_BTNL</obj_property>
+         <obj_property name="ObjectShortName">tb_BTNL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/tb_BTNC" type="logic">
+         <obj_property name="ElementShortName">tb_BTNC</obj_property>
+         <obj_property name="ObjectShortName">tb_BTNC</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/tb_SCL" type="logic">
+         <obj_property name="ElementShortName">tb_SCL</obj_property>
+         <obj_property name="ObjectShortName">tb_SCL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/tb_SDA" type="logic">
+         <obj_property name="ElementShortName">tb_SDA</obj_property>
+         <obj_property name="ObjectShortName">tb_SDA</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group261" type="group">
+      <obj_property name="label">Loader</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/start_loader" type="logic">
+         <obj_property name="ElementShortName">start_loader</obj_property>
+         <obj_property name="ObjectShortName">start_loader</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/I2C_BUSY" type="logic">
+         <obj_property name="ElementShortName">I2C_BUSY</obj_property>
+         <obj_property name="ObjectShortName">I2C_BUSY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/I2C_DONE" type="logic">
+         <obj_property name="ElementShortName">I2C_DONE</obj_property>
+         <obj_property name="ObjectShortName">I2C_DONE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/I2C_NACK" type="logic">
+         <obj_property name="ElementShortName">I2C_NACK</obj_property>
+         <obj_property name="ObjectShortName">I2C_NACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/I2C_addr" type="array">
+         <obj_property name="ElementShortName">I2C_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">I2C_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/I2C_reg_addr" type="array">
+         <obj_property name="ElementShortName">I2C_reg_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">I2C_reg_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/Loader_index" type="other">
+         <obj_property name="ElementShortName">Loader_index</obj_property>
+         <obj_property name="ObjectShortName">Loader_index</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Data_Loader/state" type="other">
+         <obj_property name="ElementShortName">state</obj_property>
+         <obj_property name="ObjectShortName">state</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group271" type="group">
+      <obj_property name="label">Master</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/data_write_0" type="array">
+         <obj_property name="ElementShortName">data_write_0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_write_0[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/data_read_0" type="array">
+         <obj_property name="ElementShortName">data_read_0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_read_0[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/I2C_Busy" type="logic">
+         <obj_property name="ElementShortName">I2C_Busy</obj_property>
+         <obj_property name="ObjectShortName">I2C_Busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/I2C_Done" type="logic">
+         <obj_property name="ElementShortName">I2C_Done</obj_property>
+         <obj_property name="ObjectShortName">I2C_Done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/I2C_NACK" type="logic">
+         <obj_property name="ElementShortName">I2C_NACK</obj_property>
+         <obj_property name="ObjectShortName">I2C_NACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/I2C_read_ready" type="logic">
+         <obj_property name="ElementShortName">I2C_read_ready</obj_property>
+         <obj_property name="ObjectShortName">I2C_read_ready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/state" type="other">
+         <obj_property name="ElementShortName">state</obj_property>
+         <obj_property name="ObjectShortName">state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/s_sda_oe" type="logic">
+         <obj_property name="ElementShortName">s_sda_oe</obj_property>
+         <obj_property name="ObjectShortName">s_sda_oe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Master/s_sda_out" type="logic">
+         <obj_property name="ElementShortName">s_sda_out</obj_property>
+         <obj_property name="ObjectShortName">s_sda_out</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group272" type="group">
+      <obj_property name="label">Slave</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_top/I2C_Slave/SCL" type="logic">
+         <obj_property name="ElementShortName">SCL</obj_property>
+         <obj_property name="ObjectShortName">SCL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/I2C_Slave/SDA" type="logic">
+         <obj_property name="ElementShortName">SDA</obj_property>
+         <obj_property name="ObjectShortName">SDA</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/I2C_Slave/state" type="other">
+         <obj_property name="ElementShortName">state</obj_property>
+         <obj_property name="ObjectShortName">state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/I2C_Slave/s_sda_oe" type="logic">
+         <obj_property name="ElementShortName">s_sda_oe</obj_property>
+         <obj_property name="ObjectShortName">s_sda_oe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/I2C_Slave/s_sda_out" type="logic">
+         <obj_property name="ElementShortName">s_sda_out</obj_property>
+         <obj_property name="ObjectShortName">s_sda_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/I2C_Slave/s_sda_in" type="logic">
+         <obj_property name="ElementShortName">s_sda_in</obj_property>
+         <obj_property name="ObjectShortName">s_sda_in</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group564" type="group">
+      <obj_property name="label">STORAGE</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/I2C_Reg_addr" type="array">
+         <obj_property name="ElementShortName">I2C_Reg_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">I2C_Reg_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/I2C_number_of_arrays" type="other">
+         <obj_property name="ElementShortName">I2C_number_of_arrays</obj_property>
+         <obj_property name="ObjectShortName">I2C_number_of_arrays</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/result_index" type="other">
+         <obj_property name="ElementShortName">result_index</obj_property>
+         <obj_property name="ObjectShortName">result_index</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/I2C_read_ready" type="logic">
+         <obj_property name="ElementShortName">I2C_read_ready</obj_property>
+         <obj_property name="ObjectShortName">I2C_read_ready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/I2C_NACK" type="logic">
+         <obj_property name="ElementShortName">I2C_NACK</obj_property>
+         <obj_property name="ObjectShortName">I2C_NACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/I2C_number_of_arrays" type="other">
+         <obj_property name="ElementShortName">I2C_number_of_arrays</obj_property>
+         <obj_property name="ObjectShortName">I2C_number_of_arrays</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/s_I2C_NACK_COUNT" type="other">
+         <obj_property name="ElementShortName">s_I2C_NACK_COUNT</obj_property>
+         <obj_property name="ObjectShortName">s_I2C_NACK_COUNT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/I2C_Read_Data_Storage/results" type="array">
+         <obj_property name="ElementShortName">results[0:7][15:0]</obj_property>
+         <obj_property name="ObjectShortName">results[0:7][15:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group581" type="group">
+      <obj_property name="label">RESET</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/switch" type="logic">
+         <obj_property name="ElementShortName">switch</obj_property>
+         <obj_property name="ObjectShortName">switch</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/switch_debounced" type="logic">
+         <obj_property name="ElementShortName">switch_debounced</obj_property>
+         <obj_property name="ObjectShortName">switch_debounced</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/switch_rising_edge" type="logic">
+         <obj_property name="ElementShortName">switch_rising_edge</obj_property>
+         <obj_property name="ObjectShortName">switch_rising_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/switch_falling_edge" type="logic">
+         <obj_property name="ElementShortName">switch_falling_edge</obj_property>
+         <obj_property name="ObjectShortName">switch_falling_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/s_clk" type="logic">
+         <obj_property name="ElementShortName">s_clk</obj_property>
+         <obj_property name="ObjectShortName">s_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/s_source" type="logic">
+         <obj_property name="ElementShortName">s_source</obj_property>
+         <obj_property name="ObjectShortName">s_source</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/s_switch_debounced" type="logic">
+         <obj_property name="ElementShortName">s_switch_debounced</obj_property>
+         <obj_property name="ObjectShortName">s_switch_debounced</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/DUT/BTNC_Reset_Debounce/timeout_cycles" type="other">
+         <obj_property name="ElementShortName">timeout_cycles</obj_property>
+         <obj_property name="ObjectShortName">timeout_cycles</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

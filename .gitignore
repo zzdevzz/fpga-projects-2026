@@ -1,0 +1,31 @@
+# =========================
+# Vivado generated folders
+# =========================
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Xilinx temporary directory
+.Xil/
+
+# Vivado logs / journals
+*.jou
+*.log
+
+# Simulation output
+*.wdb
+xsim.dir/
+
+# Generated implementation files
+*.dcp
+*.bit
+*.bin
+*.ltx
+
+# Misc Vivado generated files
+*.pb
+*.str
+*.dmp
